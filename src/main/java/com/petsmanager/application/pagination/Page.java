@@ -31,7 +31,7 @@ public class Page<T> {
     public List<T> getContent() {
         return content;
     }
-    
+
     public static final class Builder<T> {
 
         private Boolean isLast = Boolean.TRUE;
