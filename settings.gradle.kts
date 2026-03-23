@@ -1,2 +1,2 @@
-rootProject.name = "pets_manager"
+rootProject.name = "pets-manager"
 
